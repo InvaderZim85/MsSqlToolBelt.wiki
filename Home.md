@@ -13,3 +13,7 @@ The usage of the tool should relative straight forward. But here you will find a
 ## Sites
 
 - [Settings](Settings)
+- [Search](Search)
+- [Table types](TableTypes)
+- [Class generator](ClassGenerator)
+- [Replication info](ReplicationInfo)
