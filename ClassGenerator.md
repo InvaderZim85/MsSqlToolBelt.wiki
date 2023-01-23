@@ -50,7 +50,7 @@ For this reason, the following message is displayed after validation:
 
 ![image](https://user-images.githubusercontent.com/17575183/214072365-55c08ee7-e61a-427e-820b-643047345b18.png)
 
-The generated class looks like this:
+The generated class looks like this (this class will cause an error because the property `SomeValue` exists twice):
 
 ```csharp
 /*
