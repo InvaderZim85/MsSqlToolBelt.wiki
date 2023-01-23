@@ -12,4 +12,4 @@ The usage of the tool should relative straight forward. But here you will find a
 
 ## Sites
 
-- [Settings]
+- [Settings](Settings)
