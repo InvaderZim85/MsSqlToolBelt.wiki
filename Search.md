@@ -17,6 +17,8 @@ Here a short explanation of the columns:
 | Type | The data type of the column |
 | Max. Length | The max. length of the column. This value is a little bit tricky, because it shows the *length* for "text" columns but the needed space (in bit) for other data types like `int`. |
 | Precision | The precision of the column (for example how many decimal places) |
+
+| PK | Indicates if the columns is a part of the primary key |
 | Index / FK | Indicates if the column is included in an index or is used for a foreign key |
 | Identity | Indicates if the column is an identity column (*auto increment* for MySql users 😎) |
 | Null | Indicates the column allows null values |
