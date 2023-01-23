@@ -33,3 +33,4 @@ If you select a procedure, view, trigger, ... the preview shows the definition o
 - *Show indexes* (only available if a table with an index is selected): Shows a dialog with all index values of the table (e.G. primary key, foreign key)
 - *Copy / Export*: Copies, exports the preview of the table / table type (table preview)
 - *Copy*: Copies the content of the preview (SQL preview)
+- *History*: Shows you search history (you can also hit CTRL + F while your cursor stays in the search box)
