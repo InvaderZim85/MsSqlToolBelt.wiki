@@ -9,3 +9,7 @@ The program *MsSqlToolBelt* is a little helper tool which provides several funct
 ## Usage
 
 The usage of the tool should relative straight forward. But here you will find a short documentation.
+
+## Sites
+
+- [Settings](settings.md)
