@@ -1,6 +1,6 @@
 The *Replication info* shows you information about all tables which are used in your replication.
 
-![image](https://user-images.githubusercontent.com/17575183/214233226-47073883-64df-4fd7-8c53-f9c1fde0e285.png)
+![image](https://user-images.githubusercontent.com/17575183/214233375-6857c1cc-4714-4fa1-bb4f-272fbf8c048c.png)
 
 If your server doesn't have any replication, you will get the following message:
 
