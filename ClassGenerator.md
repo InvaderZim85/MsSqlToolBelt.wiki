@@ -118,10 +118,10 @@ namespace SomeFancy.Namespace
 
 ## Generate multiple classes
 
-If you want to generate multiple classes at once, you can use hit the *Generate multiple* button (on the left side below the list with the tables).
+If you want to generate multiple classes at once, you can hit the *Generate multiple* button (on the left side below the list with the tables).
 
 ![image](https://user-images.githubusercontent.com/17575183/214235101-b9b75a65-01be-44b9-96dc-57b41e5e6338.png)
 
 This is very much the same as the normal export instead that you're able to generate several class at once.
 
-> **Note**: If you've already edit a table all existing settings (alias, column selection, etc.) will be used during the class generation!
+> **Note**: All existing settings (alias, column selection, etc.) will be used during the class generation!
