@@ -6,7 +6,7 @@ On the left side you see all *objects* (procedures, views, triggers, ...) which 
 
 To export the definitions do the following:
 
-1. Specifie the desired export directory
+1. Specify the desired export directory
 2. Select the desired objects **or** insert the name of it on the right side (*Custom list*)
 3. Hit the *export* button
 4. Done 😎
