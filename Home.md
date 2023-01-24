@@ -14,4 +14,5 @@ The usage of the tool should relative straight forward. But here you will find a
 - [Search](Search)
 - [Table types](TableTypes)
 - [Class generator](ClassGenerator)
+- [Definition export](DefinitionExport)
 - [Replication info](ReplicationInfo)
