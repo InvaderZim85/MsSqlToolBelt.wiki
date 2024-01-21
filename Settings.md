@@ -93,7 +93,7 @@ The following filters are available:
 
 ### Delete an entry
 
-To delete an entry, select the desired entry and lick on *Delete*.
+To delete an entry, select the desired entry and click on *Delete*.
 
 ## Various
 
