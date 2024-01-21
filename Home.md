@@ -16,7 +16,7 @@ I have done my best to make it as easy to use as possible. But if something is n
 
 ## Sites
 
-- [The main window aka start](MainWindow]
+- [The main window aka start](MainWindow)
 - [Settings](Settings)
 - [Search](Search)
 - [Table types](TableTypes)
