@@ -66,6 +66,6 @@ To add a new server / conneciton click on *Add*. After that, the server dialog w
 
 ### Edit a server / connection
 
-Select the desired server / connection and click on *Edit*. The same dialog as under [Add a server / connection](add-a-server--connection) will be shown.
+Select the desired server / connection and click on *Edit*. The same dialog as under [Add a server / connection](#add-a-server--connection) will be shown.
 
 
