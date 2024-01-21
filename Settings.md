@@ -1,69 +1,71 @@
-In the top right corner of the application you can open the settings:
+# Settings
 
-![002](https://user-images.githubusercontent.com/17575183/214049555-259a6acc-d028-4978-b569-ba81a31e4250.png)
+You can open the settings via the settings menu item in the title bar:
+
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/e1d4cca2-8e48-47ca-9644-33c80e514826)
+
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/49abdf07-8f7d-47f3-af4b-8136f5480f21)
 
 The settings provide the following options:
 
-1. **Appearance**: The theme of the application (provided by MahApps)
-2. **Server list**: The list with your MS Sql servers
-3. **Ignore list**: The entries which sould be ignored during the SQL search
+1. **Appearance**: The theme of the application (default themes provided by [MahApps](https://github.com/MahApps/MahApps.Metro) and you custom theme colors)
+2. **Server list**: The list with your MS SQL server connections
+3. **Ignore list**: The entries which should be ignored during the search
 4. **Various**: Various settings like the export format
-5. **Import / Export**: Import / Export of the settings
+4. **Import / Export**: Import / Export of the settings
 
-![image](https://user-images.githubusercontent.com/17575183/214050288-346ceca4-bee7-4db3-bb27-751b9c66af7f.png)
+## Appearance
+
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/1a4e1c58-0bbe-40c8-9af5-c49726edf8b7)
+
+Here you can make the settings for the accent color. You can choose from a list of standard colors (provided by MahApps) or add your own color.
+
+### Add your own color
+
+To add you own color, click the *Add* button. In the dialog, you have to enter the name for the new color (have to be unique) and select a color via the color picker
+
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/421ef288-5de5-43a9-b671-1215ca2018ba)
+
+If you have entered all information click on *Ok* to save you custom color or *Cancel* to exit the dialog without saving. Your new color will be appear in the list at the end with `(Custom)` in the name.
+
+**Important**: Depending on the selected color, it may be that some texts / headings are no longer legible. Therefore, pay attention to what color you choose.
+
+### Delete a color
+
+To delete a color, select the color and click on *Delete*.
+
+**Note**: Only custom colors can be deleted.
+
+### Choose a color
+
+Once you have selected a color, click *Save* to save it. If you exit the settings without saving the selected color, the *original* color will be restored.
 
 ## Server
 
-### Add a server
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/83ca266f-b390-4547-a8cb-15374bbd7df7)
 
-To add a new server click on *Add* (Server list)
+In the "Server" section, you can manage the connections to the desired servers.
 
-![image](https://user-images.githubusercontent.com/17575183/214050475-5027a1c2-628d-4095-9165-1f73fc9b313e.png)
+You have the following options here:
 
-1. Enter the name / path of the server
-2. If you wan't do select a database hit the button *Connect*, otherwise hit *Ok* to save the entry and close the window
-3. Select the desired database
-4. Select the *Auto connect* option if you want a connection to the selected database to be created automatically
-5. Enter a name of the connection (optional). The name of the connection will be shown in the selection and the application header (if connected)
-6. Hit *Ok* to save the entry and close the window
+1. *Up* / *Down*: Moves a server up or down in connection list (in the main window).
+2. *Add*: Adds a new server / connection
+3. *Edit*: Edits the selected server / connection
+4. *Delete*: Deletes the selected server / connection
 
-> **NOTE** A maximum of one connection can be entered for one server
+### Add a server / connection
 
-### Edit a server
+To add a new server / conneciton click on *Add*. After that, the server dialog will be opened:
 
-If you wan't to edit a server, select the desired entry and hit the *Edit* button. The rest is like adding a server
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/ac0d5f20-0e48-43d7-905c-db8a72d4c5ad)
 
-### Delete a server
+- **Server**: The name / path of the MS SQL Server. For example `(localdb)\MsSqlLocalDb` for a local instance
+- **Database*: To load all available databases click on *Connect*. After that you will see all available databases. Now you can select your *favorite* database of the server.
+- **Auto connect**: If you activate this option, a connection to the selected database is automatically established when you connect to the server
+- **Name**: An optional name which will be shown behind the server name / path.
 
-Selected the desired entry and hit the *Delete* button
+### Edit a server / connection
 
-### Order of the servers
+Select the desired server / connection and click on *Edit*. The same dialog as under [Add a server / connection](add-a-server--connection) will be shown.
 
-You can change the order of the servers by hitting the *Up* / *Down* buttons
 
-## Ignore list
-
-Entries, which should be ignored / skipped during the search, can be entered under Ignore List
-
-### Add an entry
-
-To add a new entry, selected the desired filter, than insert the desired filter and hit the *Add* button
-
-![image](https://user-images.githubusercontent.com/17575183/214052557-463262ca-c7ed-41d0-9322-39348a54ee02.png)
-
-### Delete an entry
-
-Select the desired entry and hit the *Delete* button
-
-## Various
-
-The various section provides the following values:
-
-- **Copy format**: The format which will be used when you copy (CTRL + C) the content of a grid
-- **Search history count**: The count of history entries (0 = infinity)
-
-## Import / Export
-
-Here you can import / export your settings. 
-
-If you select the option *Override existing settings during import*, the import will check if a corresponding entry already exists. If this is the case, the values of the entry will be overwritten.
