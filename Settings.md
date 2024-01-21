@@ -99,6 +99,8 @@ To delete an entry, select the desired entry and click on *Delete*.
 
 Here you can manage some "other" settings like the *Copy format* or the *search history count*.
 
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/76787aa6-ed00-4862-be2c-8859207cb6f7)
+
 The *Copy format* specifies the format to be used when the content of a grid is copied with CTRL + C.
 
 You have the following options:
@@ -172,5 +174,7 @@ Id;Name;Value
 ## Import / Export
 
 Here you can export your current settings and import someone else's settings, for example.
+
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/907e86a3-a000-47b4-a177-650c028271c5)
 
 **Note**: If you check the option *Override existing settings during import*, all existing settings will be overwritten.
