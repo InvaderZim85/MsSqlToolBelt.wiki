@@ -1,0 +1,13 @@
+- [Home](Home)
+- [Main window](MainWindow]
+- [Settings](Settings)
+   - [Appearance](Settings#appearance)
+   - [Server](Settings#server)
+   - [Ignore list](Settings#ignore-list)
+   - [Various](Settings#various)
+   - [Import / Export](Settings#import--export)
+- [Search]
+- [Table types](TableTypes)
+- [Class generator](ClassGenerator)
+- [Definition export](DefinitionExport)
+- [Replication info](ReplicationInfo)
