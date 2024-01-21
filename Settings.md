@@ -57,7 +57,7 @@ You have the following options here:
 
 To add a new server / conneciton click on *Add*. After that, the server dialog will be opened:
 
-![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/ac0d5f20-0e48-43d7-905c-db8a72d4c5ad)
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/7c6fea1a-7a9c-4456-a1de-0f083e244af5)
 
 - **Server**: The name / path of the MS SQL Server. For example `(localdb)\MsSqlLocalDb` for a local instance
 - **Database*: To load all available databases click on *Connect*. After that you will see all available databases. Now you can select your *favorite* database of the server.
@@ -68,4 +68,109 @@ To add a new server / conneciton click on *Add*. After that, the server dialog w
 
 Select the desired server / connection and click on *Edit*. The same dialog as under [Add a server / connection](#add-a-server--connection) will be shown.
 
+## Ignore list
 
+If objects are not to be included in the search, they can be added here.
+
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/78744d23-c767-4cdf-b7ee-0f5e70259ce8)
+
+The ignore list is applied to the following areas:
+
+- Search
+- Definition export
+- Class generator
+
+### Add a new entry
+
+To add a new entry, select the desired *Filter* and add the *Value*. After that click on *Add*. 
+
+The following filters are available:
+
+- *Contains*
+- *Equals*
+- *Starts with*
+- *Ends with*
+
+### Delete an entry
+
+To delete an entry, select the desired entry and lick on *Delete*.
+
+## Various
+
+Here you can manage some "other" settings like the *Copy format* or the *search history count*.
+
+The *Copy format* specifies the format to be used when the content of a grid is copied with CTRL + C.
+
+You have the following options:
+
+- Markdown
+- CSV
+- ASCII Table
+- JSON
+
+### Copy format example
+
+| Id | Name | Value |
+|---|---|---|
+| 1 | Fry | 1 |
+| 2 | Bender | 2 |
+| 3 | Leela | 3 |
+
+**CSV**
+
+```csv
+Id;Name;Value
+1;Fry;1
+2;Bender;2
+3;Leela;3
+```
+
+**Markdown**
+
+```md
+| Id | Name   | Value |
+|----|--------|-------|
+| 1  | Fry    | 1     |
+| 2  | Bender | 2     |
+| 3  | Leela  | 3     |
+```
+
+**ASCII-Table**
+
+```
++----+--------+-------+
+| Id | Name   | Value |
++----+--------+-------+
+| 1  | Fry    | 1     |
+| 2  | Bender | 2     |
+| 3  | Leela  | 3     |
++----+--------+-------+
+```
+
+**JSON**
+
+```json
+[
+    {
+        "Id": 1,
+        "Name": "Fry",
+        "Value": 1
+    },
+    {
+        "Id": 2,
+        "Name": "Bender",
+        "Value": 2
+    },
+    {
+        "Id": 3,
+        "Name": "Leela",
+        "Value": 3
+    }
+]
+```
+
+## Import / Export
+
+Here you can export your current settings and import someone else's settings, for example.
+
+**Note**: If you check the option *Override existing settings during import*, all existing settings will be overwritten.
