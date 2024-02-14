@@ -99,9 +99,11 @@ To delete an entry, select the desired entry and click on *Delete*.
 
 Here you can manage some "other" settings like the *Copy format* or the *search history count*.
 
-![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/76787aa6-ed00-4862-be2c-8859207cb6f7)
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/f2f491cf-3d4f-43d3-b13e-74642a64d43b)
 
 The *Copy format* specifies the format to be used when the content of a grid is copied with CTRL + C.
+
+**Note**: If the option *Copy only 'name'* is selected, only the 'name' of a column is copied if only one row is selected. If the grid does not have a 'Name' column, the entire content of the column is copied in the specified format (see Copy format).
 
 You have the following options:
 
