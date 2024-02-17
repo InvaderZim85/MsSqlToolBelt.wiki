@@ -6,7 +6,7 @@ To search for something enter the desired phrase and hit *Enter* or the *Search*
 
 The result of the search will be shown below the search box. If you select an entry the content of the entry will be shown below. If you select a table, the preview shows the columns (with some additonal information) of the table:
 
-![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/84724e12-fea0-4eaa-89b2-555964b23226)
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/3d5b54cf-6193-4c55-96e9-58cf8af11e69)
 
 Here a short explanation of the columns:
 
@@ -42,6 +42,7 @@ If you select a procedure, view, trigger, ... the preview shows the definition o
 - *Copy / Export*: Copies, exports the preview of the table / table type (table preview)
 - *Copy*: Copies the content of the preview (SQL preview)
 - *History*: Shows you search history (you can also hit CTRL + F while your cursor stays in the search box)
+- *Open in class generator...**: Opens the selected table / table type in the class generator. This function is also available via the context menu of the search result grid. **Note**: This option is only available when you have selected a table / table type.
 
 ### Open query window
 
