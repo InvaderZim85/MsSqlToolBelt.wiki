@@ -4,7 +4,7 @@ You can open the settings via the settings menu item in the title bar:
 
 ![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/e1d4cca2-8e48-47ca-9644-33c80e514826)
 
-![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/49abdf07-8f7d-47f3-af4b-8136f5480f21)
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/27a59d11-b175-40b4-b367-fc604d81bea1)
 
 The settings provide the following options:
 
