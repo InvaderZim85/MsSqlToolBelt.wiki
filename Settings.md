@@ -40,6 +40,14 @@ To delete a color, select the color and click on *Delete*.
 
 Once you have selected a color, click *Save* to save it. If you exit the settings without saving the selected color, the *original* color will be restored.
 
+### Show / Hide tabs
+
+![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/2dde8deb-e660-436e-9242-d0d3819a53c9)
+
+If you do not need all the tabs, you can hide the tabs you do not need. To do this, uncheck the tabs you do not need and then click Save. To show a tab again, simply check the box again.
+
+Only the tabs you require will be displayed.
+
 ## Server
 
 ![image](https://github.com/InvaderZim85/MsSqlToolBelt/assets/17575183/83ca266f-b390-4547-a8cb-15374bbd7df7)
