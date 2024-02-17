@@ -42,7 +42,7 @@ If you select a procedure, view, trigger, ... the preview shows the definition o
 - *Copy / Export*: Copies, exports the preview of the table / table type (table preview)
 - *Copy*: Copies the content of the preview (SQL preview)
 - *History*: Shows you search history (you can also hit CTRL + F while your cursor stays in the search box)
-- *Open in class generator...**: Opens the selected table / table type in the class generator. This function is also available via the context menu of the search result grid. **Note**: This option is only available when you have selected a table / table type.
+- *Open in class generator...*: Opens the selected table / table type in the class generator. This function is also available via the context menu of the search result grid. **Note**: This option is only available when you have selected a table / table type.
 
 ### Open query window
 
